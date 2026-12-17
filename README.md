@@ -85,4 +85,4 @@ In one sentence: this skill fixes six recurring model weaknesses — rough readi
 
    **Portable:** a plain-text universal version works directly in other models; the full package includes scripts for Python environments.
 
-> （注：部分内容由豆包 AI 生成）
+> （豆包有贡献）
